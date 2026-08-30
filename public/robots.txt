@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_expo/
+
+Sitemap: https://colombiatebusca-app.pages.dev/sitemap.xml

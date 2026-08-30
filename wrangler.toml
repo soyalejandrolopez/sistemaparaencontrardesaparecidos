@@ -1,0 +1,4 @@
+name = "colombiatebusca-app"
+# Cuenta Business.alejandrolopezmurillo@gmail.com (cuenta actual de wrangler)
+compatibility_date = "2025-08-01"
+pages_build_output_dir = "dist"
